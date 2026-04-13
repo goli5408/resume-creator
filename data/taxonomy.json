@@ -1,0 +1,74 @@
+{
+  "roles": [
+    { "value": "product-pm",  "label": "Product PM" },
+    { "value": "growth-pm",   "label": "Growth PM" },
+    { "value": "program-pm",  "label": "Program PM" },
+    { "value": "project-pm",  "label": "Project PM" }
+  ],
+  "functions": [
+    { "value": "strategy",    "label": "Strategy & Vision" },
+    { "value": "discovery",   "label": "Discovery & Research" },
+    { "value": "execution",   "label": "Execution & Delivery" },
+    { "value": "stakeholder", "label": "Stakeholder Management" },
+    { "value": "analytics",   "label": "Data & Analytics" },
+    { "value": "growth",      "label": "Growth & Monetization" }
+  ],
+  "skills": [
+    { "value": "data-analysis",    "label": "Data Analysis" },
+    { "value": "cross-functional", "label": "Cross-functional" },
+    { "value": "communication",    "label": "Communication" },
+    { "value": "go-to-market",     "label": "Go-to-Market" },
+    { "value": "roadmapping",      "label": "Roadmapping" },
+    { "value": "user-research",    "label": "User Research" },
+    { "value": "a-b-testing",      "label": "A/B Testing" },
+    { "value": "sql",              "label": "SQL" },
+    { "value": "prioritization",   "label": "Prioritization" },
+    { "value": "alignment",        "label": "Stakeholder Alignment" }
+  ],
+  "mindset": [
+    { "value": "customer-obsession",           "label": "Customer Obsession" },
+    { "value": "end-to-end-ownership",         "label": "End-to-End Ownership" },
+    { "value": "influencing-without-authority","label": "Influencing Without Authority" },
+    { "value": "ambiguity-tolerance",          "label": "Ambiguity Tolerance" },
+    { "value": "data-driven",                  "label": "Data-Driven" },
+    { "value": "builder-mindset",              "label": "Builder Mindset" }
+  ],
+  "aiLevel": [
+    { "value": "ai-aware",        "label": "AI-Aware (concepts)" },
+    { "value": "ai-user",         "label": "AI User (daily tools)" },
+    { "value": "ai-builder",      "label": "AI Builder (prototyping)" },
+    { "value": "agentic-product", "label": "Agentic Product Design" },
+    { "value": "llm-eval",        "label": "LLM Evaluation" }
+  ],
+  "productType": [
+    { "value": "ai-native-product", "label": "AI-Native Product" },
+    { "value": "b2b-saas",          "label": "B2B SaaS" },
+    { "value": "consumer-app",      "label": "Consumer App" },
+    { "value": "platform-product",  "label": "Platform / Infra" },
+    { "value": "api-product",       "label": "API / Developer Tool" },
+    { "value": "data-product",      "label": "Data Product" },
+    { "value": "e-commerce",        "label": "E-Commerce" }
+  ],
+  "evidence": [
+    { "value": "quantitative", "label": "Quantitative (has numbers)" },
+    { "value": "qualitative",  "label": "Qualitative" },
+    { "value": "process",      "label": "Process" }
+  ],
+  "scope": [
+    { "value": "individual", "label": "Individual" },
+    { "value": "team",       "label": "Team" },
+    { "value": "org",        "label": "Org-level" },
+    { "value": "company",    "label": "Company-level" }
+  ],
+  "context": [
+    { "value": "b2b",          "label": "B2B" },
+    { "value": "b2c",          "label": "B2C" },
+    { "value": "enterprise",   "label": "Enterprise" },
+    { "value": "startup",      "label": "Startup" },
+    { "value": "scale-up",     "label": "Scale-up" },
+    { "value": "marketplace",  "label": "Marketplace" },
+    { "value": "0-to-1",       "label": "0-to-1" },
+    { "value": "growth-stage", "label": "Growth Stage" },
+    { "value": "optimization", "label": "Optimization" }
+  ]
+}

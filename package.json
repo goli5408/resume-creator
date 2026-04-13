@@ -1,0 +1,13 @@
+{
+  "name": "resume-forge",
+  "version": "2.0.0",
+  "description": "Local resume bullet manager — filter, select, copy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "open": "^9.1.0"
+  }
+}
