@@ -111,21 +111,21 @@ Each bullet in `data/bullets.json` follows this schema:
 
 ```json
 {
-  "id": "tal-16",
-  "company": "Taiwan AI Labs",
-  "title": "Growth Product Manager",
-  "dates": "Mar 2024 – Aug 2025",
-  "text": "Diagnosed through support ticket analysis that agents spent 40% of their time searching unstructured documents; pivoted product strategy to a Retrieval-Augmented Generation (RAG) knowledge system, reducing ticket handling time by 40% within eight months.",
+  "id": "acme-03",
+  "company": "Acme Corp",
+  "title": "Senior Product Manager",
+  "dates": "Jan 2023 – Present",
+  "text": "Identified through user interviews and funnel analysis that 60% of trial users churned before reaching the activation event; redesigned onboarding flow with personalized checklists, lifting 30-day retention by 22% within one quarter.",
   "tags": {
-    "roles":       ["product-pm"],
-    "functions":   ["discovery", "strategy", "execution"],
-    "skills":      ["user-research", "data-analysis", "roadmapping"],
-    "mindset":     ["customer-obsession", "data-driven", "end-to-end-ownership"],
-    "aiLevel":     "ai-builder",
-    "productType": ["ai-native-product", "b2b-saas"],
+    "roles":       ["product-pm", "growth-pm"],
+    "functions":   ["discovery", "execution", "growth"],
+    "skills":      ["user-research", "data-analysis", "a-b-testing"],
+    "mindset":     ["customer-obsession", "data-driven"],
+    "aiLevel":     "ai-user",
+    "productType": ["b2b-saas", "consumer-app"],
     "evidence":    "quantitative",
-    "scope":       "org",
-    "context":     ["b2b", "enterprise"]
+    "scope":       "team",
+    "context":     ["b2b", "growth-stage"]
   }
 }
 ```
